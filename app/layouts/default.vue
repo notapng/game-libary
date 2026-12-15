@@ -167,7 +167,7 @@ onBeforeUnmount(() => {
             <span>Recommended</span>
           </button>
           <a
-            href="https://github.com/moonyxk/game-libary"
+            href="https://github.com/notapng/game-libary"
             class="header-search-button nav-recommendation-button"
             target="_blank"
             rel="noopener noreferrer"
